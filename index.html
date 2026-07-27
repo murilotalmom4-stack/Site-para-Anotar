@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Anotador</title>
+        <meta charset="UTP-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+                <button class="Menu">
+                    <img src="Menu.webp" alt="Menu" style="width: 30px; height: 45px; text-align: start;">
+                </button>
+                </div>
+                <h3 style="color: blanchedalmond; font-size: larger;">
+                Olá! Anote o que quiser
+                </h3>
+                <div class="direita">
+                    <button class="conta" onclick="window.location.href='login.html'">
+                        <img src="perfil.png" alt="foto do perfil" style="text-align: center; width: 50px; height: 50px; margin-left: 100px; border-radius: 50px;">
+                    </button>
+                </div>
+        </header>
+        <div class="subtítulo">
+            <h3>Escolha as opções!!!</h3>
+        </div>
+        <main>
+            <div class="conteiner-dad">
+                
+                <div class="notepad">
+                    <section>
+                        <form action="">
+                            <!-- A seção das anotações -->
+                            <fieldset name="anotações" style="height: 150px;">
+                                <!-- O título da seção -->
+                                <legend>Anotações</legend>
+                                <!-- A primeira pergunta -->
+                            <label for="">
+                                <b>Que tipo de anotações você esta fazendo?</b>
+                            </label>
+                            <br>
+                                <!-- As opções do tipo de anotação -->
+                                <select name="Tipo_de_Anotações" id="annotationtype">
+                                    <option value="" disabled selected>O que você vai anotar?</option>
+                                    <option value="resumo-aula">📝 Resumo de Aula</option>
+                                    <option value="lista-tarefas">✅ Lista de Tarefas (To-Do)</option>
+                                    <option value="revisao-prova">🎯 Revisao para Prova</option>
+                                    <option value="metodo-cornell">📋 Método Cornell</option>
+                                    <option value="mapa-mental">💡 Insights / Mapa Mental</option>
+                                    <option value="citacao">📚 Citação ou Referência</option>
+                                    <option value="trabalho-grupo">👥 Notas de Trabalho em Grupo</option>
+                                    <option value="laboratorio">🔬 Relatório de Laboratório / Prática</option>
+                                    <option value="cronograma">📅 Planejamento / Cronograma</option>
+                                    <option value="outro">✨ Outros Assuntos</option>
+                                </select>
+                            <br>
+                                <label for="faculdades">
+                                    <b>Qual a finalidade da sua anotação?</b>
+                                </label>
+                            <br>
+                                <select name="finalidade" id="porpuse">
+                                    <option value="" disabled selected>Selecione</option>
+                                    <option value="estudar-prova">🚀 Estudar para Prova / Concurso</option>
+                                    <option value="entregar-trabalho">📦 Entregar Trabalho / Atividade</option>
+                                    <option value="memorizar-longo-prazo">🧠 Memorizar a Longo Prazo (Revisão)</option>
+                                    <option value="aplicar-pratica">🛠️ Aplicar na Prática / Projetos</option>
+                                    <option value="organizar-rotina">📅 Organizar Rotina e Prazos</option>
+                                    <option value="apresentar-aula">🗣️ Apresentar em Aula / Seminário</option>
+                                    <option value="consulta-futura">🔍 Guardar para Consulta Futura</option>
+                                    <option value="brainstorming">⚡ Descarregar Ideias (Brainstorming)</option>
+                                </select>
+                            <br>
+                            </fieldset>
+                            <!-- Termina o primeiro e começa o segundo -->
+                            <fieldset style="height: 200px;">
+                                <legend>Faculdade</legend>
+                            <label for="">
+                                <b>Qual fase da educação você está fazendo?</b>
+                            </label>
+                            <br>
+                                <select name="FaseEscolar" id="">
+                                    <option value="selecione" disabled selected>Selecione</option>
+                                    <option value="fundamental1">Ensino Fundamental 1 (1°-5°)</option>
+                                    <option value="fundamental2">Ensino Fundamental 2 (6°-9°)</option>
+                                    <option value="ensinomedio">Ensino Médio</option>
+                                    <option value="faculdade">Ensino Superior (Faculdade)</option>
+                                </select>
+                            <br>
+                                <label for="curso">
+                                    <b>Qual curso de faculdade você esta fazendo?</b>
+                                </label>
+                            <br>
+                                <select name="cursos" id="course">
+                                    <option value="selecione" disabled selected>Selecione</option>
+                                    <option value="administracao">Administração</option>
+                                    <option value="arquitetura">Arquitetura e Urbanismo</option>
+                                    <option value="biomedicina">Biomedicina</option>
+                                    <option value="ciencias-contabeis">Ciências Contábeis</option>
+                                    <option value="ciencia-computacao">Ciência da Computação</option>
+                                    <option value="design-grafico">Design Gráfico</option>
+                                    <option value="direito">Direito</option>
+                                    <option value="enfermagem">Enfermagem</option>
+                                    <option value="engenharia-civil">Engenharia Civil</option>
+                                    <option value="engenharia-producao">Engenharia de Produção</option>
+                                    <option value="engenharia-software">Engenharia de Software</option>
+                                    <option value="farmacia">Farmácia</option>
+                                    <option value="fisioterapia">Fisioterapia</option>
+                                    <option value="jornalismo">Jornalismo</option>
+                                    <option value="medicina">Medicina</option>
+                                    <option value="medicina-veterinaria">Medicina Veterinária</option>
+                                    <option value="nutricao">Nutrição</option>
+                                    <option value="odontologia">Odontologia</option>
+                                    <option value="psicologia">Psicologia</option>
+                                    <option value="publicidade">Publicidade e Propaganda</option>
+                                </select>
+                            <br>
+                            <label for="facul">
+                                <b>Em qual faculdade você esta fazendo o seu curso?</b>
+                            </label>
+                            <br>
+                                <select id="faculdades" name="faculdades">
+                                    <option value="" disabled selected>---selecione---</option>
+                                    <option value="usp">Universidade de São Paulo (USP)</option>
+                                    <option value="unicamp">Universidade Estadual de Campinas (UNICAMP)</option>
+                                    <option value="ufrj">Universidade Federal do Rio de Janeiro (UFRJ)</option>
+                                    <option value="ufmg">Universidade Federal de Minas Gerais (UFMG)</option>
+                                    <option value="unesp">Universidade Estadual Paulista (UNESP)</option>
+                                    <option value="ufrgs">Universidade Federal do Rio Grande do Sul (UFRGS)</option>
+                                    <option value="ufsc">Universidade Federal de Santa Catarina (UFSC)</option>
+                                    <option value="unb">Universidade de Brasília (UnB)</option>
+                                    <option value="ufpr">Universidade Federal do Paraná (UFPR)</option>
+                                    <option value="ufpe">Universidade Federal de Pernambuco (UFPE)</option>
+                                    <option value="ufba">Universidade Federal da Bahia (UFBA)</option>
+                                    <option value="ufc">Universidade Federal do Ceará (UFC)</option>
+                                    <option value="ufscar">Universidade Federal de São Carlos (UFSCar)</option>
+                                    <option value="unifesp">Universidade Federal de São Paulo (UNIFESP)</option>
+                                    <option value="pucsp">Pontifícia Universidade Católica de São Paulo (PUC-SP)</option>
+                                    <option value="pucrio">Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio)</option>
+                                    <option value="fgv">Fundação Getulio Vargas (FGV)</option>
+                                    <option value="mackenzie">Universidade Presbiteriana Mackenzie</option>
+                                    <option value="pucminas">Pontifícia Universidade Católica de Minas Gerais (PUC Minas)</option>
+                                    <option value="ufrn">Universidade Federal do Rio Grande do Norte (UFRN)</option>
+                                </select>
+                            </fieldset>
+                            <br>
+                            <br>
+                            <fieldset name="datas" style="height: 150px;">
+                                <legend>As datas</legend>
+                                <label for="">
+                                    <b>Em qual dia você está fazendo esta anotação?</b>
+                                </label>
+                                <br>
+                                <input type="date" placeholder="Digite a dada da anotação">
+                                <br>
+                                <label for="finalisar">
+                                    <b>Qual a data de finalização da anotação?</b>
+                                </label>
+                                <br>
+                                <input type="date">
+                            </fieldset>
+                        </form>
+                    </section>
+                    <h3 class="segundo-subtitulo">Escreva!!!</h3>
+                    <section>
+                        <textarea name="area" id="textarea" placeholder="Faça as suas anotações..." contenteditable="" rows="10" cols="100"></textarea>
+                    </section>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div>
+                <div class="butão">
+                    <button onclick="limpar()" class="limpar">Limpar</button>
+                    <button onclick="salvar()" class="salvar">Salvar</button>
+                </div>
+                <div>
+                    <p class="direitos-reservados">Todos o direitos reservados à Murilo Talmom <br> Projeto Autônomo, 2026</p>
+                </div>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
